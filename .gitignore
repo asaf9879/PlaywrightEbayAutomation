@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+*.cache
+*.log
+
+# Playwright
+playwright-report/
+test-results/
+
+# Reports
+Reports/
